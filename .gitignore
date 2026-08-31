@@ -1,7 +1,7 @@
 # Dependencies
 node_modules/
 
-# Environment variables and secrets
+# Environment variables
 .env
 .env.*
 !.env.example
@@ -21,6 +21,6 @@ npm-debug.log*
 .vscode/
 .idea/
 
-# Operating system files
+# Operating system
 .DS_Store
 Thumbs.db
