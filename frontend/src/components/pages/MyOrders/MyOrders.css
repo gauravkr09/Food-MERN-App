@@ -1,0 +1,138 @@
+.my-orders {
+  min-height: 60vh;
+  padding: 70px 0;
+}
+
+.my-orders h1,
+.orders-login-message h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin-bottom: 30px;
+}
+
+.orders-list {
+  display: grid;
+  gap: 22px;
+}
+
+.order-card {
+  overflow: hidden;
+  border: 1px solid #ded7b7;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(39, 34, 13, 0.08);
+}
+
+.order-card-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 22px;
+  background: #fff8d9;
+}
+
+.order-card-top > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.order-card-top span,
+.order-card-footer {
+  color: #686046;
+  font-size: 0.9rem;
+}
+
+.order-status {
+  justify-self: end;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #fedd62;
+  color: #1d1b12 !important;
+  font-weight: 700;
+}
+
+.status-delivered {
+  background: #d8f5df;
+  color: #17652c !important;
+}
+
+.status-cancelled {
+  background: #ffe0e0;
+  color: #9a2020 !important;
+}
+
+.order-items-list {
+  padding: 8px 22px;
+}
+
+.order-item-row {
+  display: grid;
+  grid-template-columns: 54px 1fr auto auto;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee9d5;
+}
+
+.order-item-row:last-child {
+  border-bottom: 0;
+}
+
+.order-item-row img {
+  width: 54px;
+  height: 54px;
+  border-radius: 9px;
+  object-fit: cover;
+}
+
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px 20px;
+}
+
+.order-card-footer button,
+.orders-state button,
+.orders-login-message button {
+  border: 0;
+  border-radius: 8px;
+  background: #17150d;
+  color: #fff;
+  padding: 10px 16px;
+}
+
+.orders-state,
+.orders-login-message {
+  min-height: 45vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.orders-state img {
+  width: 70px;
+}
+
+@media (max-width: 700px) {
+  .order-card-top {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .order-status {
+    justify-self: start;
+  }
+
+  .order-item-row {
+    grid-template-columns: 48px 1fr auto;
+  }
+
+  .order-item-row strong {
+    grid-column: 2 / -1;
+  }
+}

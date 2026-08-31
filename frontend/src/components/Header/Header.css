@@ -1,0 +1,71 @@
+.carousel {
+  position: relative;
+}
+
+.carousel::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.04));
+  content: "";
+  pointer-events: none;
+}
+
+.carousel .image {
+  width: 100%;
+  height: clamp(360px, 42vw, 560px);
+  object-fit: cover;
+}
+
+.rasoii-hero-copy {
+  right: auto;
+  bottom: 18%;
+  left: 7%;
+  z-index: 2;
+  width: min(620px, 80%);
+  color: #fff;
+  text-align: left;
+}
+
+.rasoii-hero-copy p {
+  margin-bottom: 8px;
+  color: #fedd62;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.rasoii-hero-copy h1 {
+  margin-bottom: 22px;
+  font-size: clamp(2.2rem, 6vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+
+.rasoii-hero-copy a {
+  display: inline-block;
+  border-radius: 9px;
+  background: #fedd62;
+  color: #17150d;
+  padding: 12px 18px;
+  font-weight: 800;
+}
+
+.carousel-indicators,
+.carousel-control-prev,
+.carousel-control-next {
+  z-index: 3;
+}
+
+@media (max-width: 580px) {
+  .rasoii-hero-copy {
+    bottom: 14%;
+    left: 6%;
+    width: 88%;
+  }
+
+  .rasoii-hero-copy p {
+    font-size: 0.72rem;
+  }
+}

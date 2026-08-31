@@ -1,0 +1,56 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 74px;
+  background: #fedd62;
+  padding: 9px 4vw;
+}
+
+.navbar .logo {
+  width: 105px;
+}
+
+.admin-navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-navbar-actions > div {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.admin-navbar-actions span {
+  color: #655a29;
+  font-size: 0.78rem;
+}
+
+.navbar .profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.admin-navbar-actions button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(23, 21, 13, 0.3);
+  border-radius: 50%;
+  background: transparent;
+}
+
+@media (max-width: 520px) {
+  .admin-navbar-actions > div,
+  .navbar .profile {
+    display: none;
+  }
+}

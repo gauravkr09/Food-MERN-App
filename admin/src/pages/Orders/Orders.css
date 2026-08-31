@@ -1,0 +1,78 @@
+.order-list {
+  display: grid;
+  gap: 18px;
+}
+
+.order-item {
+  display: grid;
+  grid-template-columns: 58px minmax(240px, 1.5fr) minmax(160px, 0.7fr) 190px;
+  align-items: start;
+  gap: 20px;
+  border: 1px solid #dfd7b6;
+  border-radius: 13px;
+  background: #fff;
+  padding: 20px;
+}
+
+.order-item > img {
+  width: 52px;
+}
+
+.order-item-food {
+  display: grid;
+  gap: 5px;
+}
+
+.order-item-food p,
+.order-meta span {
+  color: #6d664f;
+  font-size: 0.87rem;
+}
+
+.order-item-address {
+  max-width: 480px;
+}
+
+.order-meta {
+  display: grid;
+  gap: 5px;
+}
+
+.order-status-control select {
+  width: 100%;
+  border: 1px solid #d4c994;
+  border-radius: 8px;
+  background: #fff5c6;
+  padding: 10px;
+}
+
+.order-status-control select:disabled {
+  opacity: 0.65;
+}
+
+@media (max-width: 1050px) {
+  .order-item {
+    grid-template-columns: 52px 1fr 190px;
+  }
+
+  .order-meta {
+    grid-column: 2;
+  }
+
+  .order-status-control {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+}
+
+@media (max-width: 680px) {
+  .order-item {
+    grid-template-columns: 44px 1fr;
+  }
+
+  .order-meta,
+  .order-status-control {
+    grid-column: 2;
+    grid-row: auto;
+  }
+}

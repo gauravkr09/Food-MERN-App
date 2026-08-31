@@ -1,0 +1,84 @@
+.list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+}
+
+.list-heading > input {
+  width: min(290px, 100%);
+  border: 1px solid #d7cfaf;
+  border-radius: 999px;
+  padding: 11px 16px;
+}
+
+.list-table {
+  overflow-x: auto;
+  border: 1px solid #ded7b7;
+  border-radius: 13px;
+  background: #fff;
+}
+
+.list-table-format {
+  min-width: 760px;
+  display: grid;
+  grid-template-columns: 75px minmax(160px, 1.5fr) 1fr 0.7fr 0.8fr 95px;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #eee8d1;
+  padding: 13px 16px;
+}
+
+.list-table-format.title {
+  border-top: 0;
+  background: #fedd62;
+  color: #4a411d;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.list-table-format > img {
+  width: 58px;
+  height: 52px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.availability {
+  color: #1b7838;
+  font-weight: 700;
+}
+
+.availability.off {
+  color: #9c2a2a;
+}
+
+.list-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.list-actions button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #d9d0ab;
+  border-radius: 8px;
+  background: #fff9df;
+}
+
+.list-actions .delete-action {
+  color: #9d2929;
+}
+
+@media (max-width: 620px) {
+  .list-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .list-heading > input {
+    width: 100%;
+  }
+}

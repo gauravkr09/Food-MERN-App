@@ -1,0 +1,147 @@
+.rasoii-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  min-height: 72px;
+  background: #fedd62;
+}
+
+.nav_logo {
+  color: #17150d;
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.rasoii-nav-links {
+  gap: 8px;
+}
+
+.rasoii-nav-links .nav-link {
+  position: relative;
+  border-radius: 8px;
+  color: #28230f;
+  font-weight: 600;
+  padding-inline: 13px !important;
+}
+
+.rasoii-nav-links .nav-link:hover,
+.rasoii-nav-links .nav-link.active {
+  background: rgba(255, 255, 255, 0.48);
+  color: #000;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.cart-link {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  font-size: 1.1rem;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background: #17150d;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.login-trigger,
+.profile-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  border: 1px solid rgba(23, 21, 13, 0.35);
+  border-radius: 999px;
+  background: transparent;
+  color: #17150d;
+  padding: 7px 15px;
+  font-weight: 700;
+}
+
+.navbar-profile {
+  position: relative;
+}
+
+.profile-trigger img {
+  width: 27px;
+  height: 27px;
+}
+
+.nav-profile-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 10;
+  width: 175px;
+  margin: 0;
+  border: 1px solid #e1d8ad;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(38, 32, 5, 0.16);
+  list-style: none;
+  padding: 8px;
+}
+
+.nav-profile-dropdown a,
+.nav-profile-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 42px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #17150d;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.nav-profile-dropdown a:hover,
+.nav-profile-dropdown button:hover {
+  background: #fff5ca;
+}
+
+.nav-profile-dropdown img {
+  width: 20px;
+}
+
+@media (max-width: 991px) {
+  .rasoii-navbar .navbar-collapse {
+    padding: 15px 0 8px;
+  }
+
+  .rasoii-nav-links {
+    gap: 2px;
+  }
+
+  .navbar-actions {
+    justify-content: space-between;
+    border-top: 1px solid rgba(23, 21, 13, 0.15);
+    padding-top: 14px;
+  }
+
+  .nav-profile-dropdown {
+    right: auto;
+    left: 0;
+  }
+}

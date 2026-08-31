@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #fcfcf8;
+  color: #17150d;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.app-content {
+  display: flex;
+  min-height: calc(100vh - 74px);
+}
+
+.admin-main {
+  min-width: 0;
+  flex: 1;
+}
+
+.admin-page {
+  width: min(1120px, calc(100% - 60px));
+  min-height: 65vh;
+  margin: 0 auto;
+  padding: 50px 0;
+}
+
+.admin-page-heading {
+  margin-bottom: 28px;
+}
+
+.admin-page-heading p {
+  color: #8b7113;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.admin-page-heading h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.admin-state {
+  min-height: 260px;
+  display: grid;
+  place-items: center;
+  color: #6e674f;
+  text-align: center;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(174, 135, 0, 0.35);
+  outline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+  .admin-page {
+    width: calc(100% - 28px);
+    padding: 35px 0;
+  }
+}
